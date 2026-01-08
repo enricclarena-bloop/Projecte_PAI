@@ -1,0 +1,59 @@
+/* 1. Estil del cos: Fem que el formulari estigui centrat i es vegi net */
+body {
+    font-family: sans-serif;
+    background-color: #f8f9fa; /* Un gris gairebé blanc, molt modern */
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+/* 2. Contenidor: Una caixa blanca senzilla amb vora fina */
+.container {
+    background: white;
+    width: 400px;
+    padding: 30px;
+    border: 1px solid #ddd; /* Vora gris clara */
+    border-radius: 4px;    /* Cantons lleugerament arrodonits */
+}
+
+/* 3. Títol: Elegant i sobri */
+h1 {
+    font-size: 24px;
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* 4. Camps d'entrada: Amplada total i espaiat intern */
+input[type="text"], 
+input[type="password"], 
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Molt important: manté l'amplada correcta */
+}
+
+/* 5. Botons: El d'enviar en blau i l'altre més discret */
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    cursor: pointer;
+    border-radius: 4px;
+    border: none;
+    font-weight: bold;
+}
+
+#btnEnviar {
+    background-color: #007bff; /* Blau clàssic d'Internet */
+    color: white;
+}
+
+#btnEsborrar {
+    background-color: transparent;
+    color: #666;
+    text-decoration: underline; /* Sembla un enllaç, és més elegant */
+}

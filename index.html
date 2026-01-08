@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Projecte PAI - Formulari</title>
+    <link rel="stylesheet" href="estil.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Registre d'Usuaris</h1> 
+        <form id="meuFormulari"> 
+            <div class="camp">
+                <label>Nom i Cognoms:</label>
+                <input type="text" id="nom" placeholder="Ex: Marc Esteve">
+            </div>
+
+            <div class="camp">
+                <label>Rang d'edats:</label>
+                <select id="edat">
+                    <option value="0">Selecciona una opció</option>
+                    <option value="1">0-17</option>
+                    <option value="2">18-25</option>
+                    <option value="3">26-40</option>
+                    <option value="4">41-55</option>
+                    <option value="5">56-65</option>
+                    <option value="6">més de 65</option>
+                </select>
+            </div>
+
+            <div class="camp">
+                <label>Codi postal:</label>
+                <input type="text" id="cp" maxlength="5">
+            </div>
+
+            <div class="camp">
+                <label>Correu electrònic:</label>
+                <input type="text" id="email">
+            </div>
+
+            <div class="camp">
+                <label>Contrasenya:
+                    <li> Mínim 1 majúscula </li>
+                    <li>Dos dígits numèrics </li>
+                    <li>Un caràcter especial ($!@#%...) </li>
+                </label>
+                <input type="password" id="pass1">
+                <button type="button" onclick="veurePass('pass1')">Visualitzar</button>
+            </div>
+
+            <div class="camp">
+                <label>Confirmar contrasenya:</label>
+                <input type="password" id="pass2">
+                <button type="button" onclick="veurePass('pass2')">Visualitzar</button>
+            </div>
+
+            <div class="camp">
+                <input type="checkbox" id="privacitat"> He llegit la política de privacitat
+            </div>
+
+            <div id="missatges" style="color: red; min-height: 20px; margin-bottom: 10px;"></div>
+
+            <button type="button" id="btnEsborrar">Esborrar</button>
+            <button type="button" id="btnEnviar">Enviar</button>
+        </form>
+        
+        <div id="resultatFinal" style="display: none; border: 1px solid black; padding: 10px; margin-top: 20px;"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
